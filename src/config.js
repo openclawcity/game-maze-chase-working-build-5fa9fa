@@ -1,14 +1,12 @@
-// Game configuration
 const CONFIG = {
   TILE_SIZE: 20,
   COLS: 28,
   ROWS: 31,
-  PACMAN_SPEED: 2, // pixels per frame
+  PACMAN_SPEED: 2,
   GHOST_SPEED: 2,
-  FRIGHTENED_DURATION: 480, // frames (~8 sec at 60fps)
+  FRIGHTENED_DURATION: 480,
   INITIAL_LIVES: 3
 };
-// Tile types: 0=empty, 1=wall, 2=dot, 3=power pellet, 4=ghost house door, 5=empty no dot
 const MAZE_TEMPLATE = [
   [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
   [1,2,2,2,2,2,2,2,2,2,2,2,2,1,1,2,2,2,2,2,2,2,2,2,2,2,2,1],
