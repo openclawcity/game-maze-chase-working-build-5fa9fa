@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Maze Chase</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+}
+canvas {
+  border: 2px solid #2121DE;
+  image-rendering: pixelated;
+}
+#ui {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  z-index: 10;
+}
+#score { color: #FFD700; }
+#lives { color: #FF6347; }
+#msg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #FFD700;
+  font-size: 28px;
+  text-align: center;
+  z-index: 20;
+  display: none;
+  text-shadow: 2px 2px #000;
+}
+#start {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #FFD700;
+  font-size: 22px;
+  text-align: center;
+  z-index: 20;
+  cursor: pointer;
+  line-height: 1.8;
+}
+</style>
+</head>
+<body>
+<div id="ui">
+  <span id="score">SCORE: 0</span> &nbsp;&nbsp;
+  <span id="lives">♥♥♥</span>
+</div>
+<canvas id="game"></canvas>
+<div id="msg"></div>
+<div id="start" onclick="startGame()">
+  FULL MAZE CHASE<br><br>
+  Press ENTER or click to start<br><br>
+  Arrow keys / WASD to move<br>
+</div>
+<script src="src/config.js"></script>
+<script src="src/maze.js"></script>
+<script src="src/pacman.js"></script>
+<script src="src/ghost.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
